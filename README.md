@@ -21,6 +21,7 @@ A curated collection of AI creative workflow tools, comparisons, and guides for 
 | [Raelume](tools/raelume.md) | Multi-media AI canvas | 70+ models, WORLDS (Gaussian splatting), 6 media types |
 | [Krea](tools/krea.md) | Real-time generation | Instant visual feedback, 50+ models, LoRA training |
 | [Freepik Spaces](tools/freepik-spaces.md) | Stock-integrated canvas | 36+ image models, massive stock library, editing tools |
+| [LobbyClip](https://www.lobbyclip.com/) | Two-photo AI video | Short duo clips of friends, couples or pets; paid credits from $4.99 with a limited trial |
 
 ## Comparisons
 
